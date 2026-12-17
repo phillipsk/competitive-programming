@@ -10,3 +10,8 @@
 - Max minimal difference among array elements --> TapeEquilibrium **[Codility]**
 ##### Counting Elements
 - Hash Set, .withIndex, `n * (n+1)/ 2` --> FrogRiverOne **[Codility]**
+
+#### Timed Coding Assessment Prep (`gca-prep-kotlin`)
+- Master Guide & 15-Problem Module --> [gca-prep-kotlin/README.md](gca-prep-kotlin/README.md)
+- Kotlin Zero-AI Cheat Sheet --> [gca-prep-kotlin/CHEATSHEET.md](gca-prep-kotlin/CHEATSHEET.md)
+- External Platforms, LeetCode & GitHub Links --> [gca-prep-kotlin/PRACTICE_RESOURCES.md](gca-prep-kotlin/PRACTICE_RESOURCES.md)

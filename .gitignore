@@ -89,3 +89,7 @@ fabric.properties
 
 /leetcode-kotlin/build
 /leetcode-kotlin/.gradle
+
+/gca-prep-kotlin/build/
+/gca-prep-kotlin/.gradle/
+/gca-prep-kotlin/.kotlin/
